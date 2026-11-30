@@ -7,8 +7,8 @@ on:
     tags: [v*]
 
 env:
-  # One nvm image for every variant, on the Java 21 core: the agent runs on its Java 21 (PLT-2159)
-  NVM_TAG: 3395.v6e5377b_0fb_3c-5-jdk21-df5d94a-e7bb0a9
+  # One nvm image for every variant, on the fixed Java 21 core (21.0.13.1+2): the agent runs on its Java 21
+  NVM_TAG: 3396.ve02b_5cde31b_2-4-jdk21-901b0a2-e7bb0a9
 
 jobs:
   build:
