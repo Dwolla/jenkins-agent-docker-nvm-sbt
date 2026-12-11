@@ -1,6 +1,7 @@
 ARG NVM_TAG
-# The build JDK this image's label promises (java11-nvm-sbt, java17-nvm-sbt). The agent itself
-# runs on the core image's Java 21 through JENKINS_JAVA_BIN; builds use this JDK as JAVA_HOME.
+# The build JDK this image's label promises (java11-nvm-sbt, java17-nvm-sbt, java21-nvm-sbt,
+# java25-nvm-sbt). The agent itself runs on the core image's Java 21 through JENKINS_JAVA_BIN;
+# builds use this JDK as JAVA_HOME.
 ARG BUILD_JDK_IMAGE
 
 FROM ${BUILD_JDK_IMAGE} AS build-jdk
